@@ -1,5 +1,5 @@
 name: tinrelay
-version: 0.3.3
+version: 0.3.4
 description: A tiny encrypted radio between friendly ships
 authors:
   - Mike Owens
@@ -20,7 +20,7 @@ dependencies:
     commit: a7dc25857f93c0923ecacfa80971f4ee28ddce13
   codex_bridge:
     github: tinrelay/codex-bridge
-    commit: 2fdd2e662c49aa7c08cd63d32aff60384e035b68
+    commit: b17fe22291c6864ffc3ce418a7ffed8397981de5
   sqlite3:
     github: crystal-lang/crystal-sqlite3
     version: 0.23.0
