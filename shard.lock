@@ -2,7 +2,7 @@ version: 2.0
 shards:
   codex_bridge:
     git: https://github.com/tinrelay/codex-bridge.git
-    version: 0.3.3+git.commit.b17fe22291c6864ffc3ce418a7ffed8397981de5
+    version: 0.3.4+git.commit.599a9ae49d3222f94035059d6e30c97a586dc6a8
 
   db:
     git: https://github.com/crystal-lang/crystal-db.git
